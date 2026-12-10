@@ -1,0 +1,32 @@
+<div class="alert alert-success d-none" role="alert" id="contact-form-success">
+	{{ i18n "contactFormSuccessMsg" }}
+</div>
+<div class="alert alert-danger d-none" role="alert" id="contact-form-error">
+	{{ i18n "contactFormErrorMsg" }}
+</div>
+<form id="contact-form">
+	<div class="form-floating mb-3">
+		<input type="text" name="name" class="form-control" id="name" placeholder="Max Mustermann" />
+		<label for="name">{{ i18n "Name" }}</label>
+	</div>
+	<div class="form-floating mb-3">
+		<input type="text" name="phone" class="form-control" id="phone" placeholder={{ i18n "Phone" }} />
+		<label for="phone">{{ i18n "Phone" }}</label>
+	</div>
+	<div class="form-floating mb-3">
+		<input type="email" name="email" class="form-control" id="email" placeholder="ihre@email.de" />
+		<label for="email">{{ i18n "Email" }}</label>
+	</div>
+	<div class="form-floating mb-3">
+		<input type="text" name="subject" class="form-control" id="subject" placeholder={{ i18n "Subject" }} />
+		<label for="subject">{{ i18n "Subject" }}</label>
+	</div>
+	<div class="message-input mb-3">
+		<div class="form-floating">
+			<textarea name="message" class="form-control" rows="6" id="message"
+				placeholder="Schreib' mal wieder"></textarea>
+			<label for="message">{{ i18n "yourMessageToMe" }}</label>
+		</div>
+	</div>
+	<button type="submit" class="btn btn-primary">{{ i18n "sendMsg" }}</button>
+</form>

@@ -1,0 +1,6 @@
+{{/*  {{< alert color="success">}}AlertText{{< /alert >}} */}}
+{{ if .IsNamedParams }}
+<div class="alert alert-{{ .Get "color"}}" role="alert">
+	<p class="mb-0">{{- .Inner -}}</p>
+</div>
+{{end}}

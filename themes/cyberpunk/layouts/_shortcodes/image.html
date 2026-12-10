@@ -1,0 +1,29 @@
+{{ $src := .Get "src" }}
+{{ $image := resources.Get $src }}
+
+{{ $width := .Get "width" | default "200" }}
+{{ $height := .Get "height" | default "200" }}
+{{ $class := .Get "class" | default "image-fluid" }}
+{{ $caption := .Get "caption" | default nil }}
+{{ $alt := .Get "alt" | default $image.Name }}
+
+{{ if not $image }}
+  <p><strong>Error:</strong> Image '{{ $src }}' not found.</p>
+  {{ return }}
+{{ end }}
+
+{{ $isSVG := eq $image.MediaType.SubType "svg" }}
+
+{{ if not $isSVG }}
+  {{ $image = $image.Resize (printf "%sx%s" $width $height) }}
+{{ end }}
+
+<figure class="{{ $class }}">
+  <img src="{{ $image.RelPermalink }}"
+       alt="{{ $alt }}"
+       {{ if not $isSVG }} width="{{ $width }}" height="{{ $height }}" {{ end }}>
+       
+  {{ if $caption }}
+    <figcaption><h4>{{ $caption }}</h4></figcaption>
+  {{ end }}
+</figure>

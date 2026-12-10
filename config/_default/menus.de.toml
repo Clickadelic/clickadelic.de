@@ -23,7 +23,7 @@
 	weight     = 50
 
 [[footer]]
-	identifier = "disclaimer"
+	identifier = "disclaimerPage"
 	name       = "Impressum"
 	url        = "/de/impressum"
 	weight     = 10

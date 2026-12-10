@@ -37,8 +37,8 @@
 	width: 100px;
 	height: 100px;
 	border: 2px solid currentColor;
-	bottom: 15%;
-	left: 25%;
+	bottom: random(15%, 30%);
+	left: random(15%, 30%);
 	transform: rotate(45deg);
 	animation: float 28s ease-in-out infinite reverse;
 }

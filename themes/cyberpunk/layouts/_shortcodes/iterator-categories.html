@@ -1,0 +1,11 @@
+{{define "iterator-category"}}
+<div class="row">
+    <div class="col">
+      <span class="text-light-gray">{{ .Date.UTC.Format "01. January 2006" }}, </span>
+      <span class="text-muted">{{- i18n "in" -}}</span>
+        {{ range .Params.categories }}
+        <a href="{{ $.Site.BaseURL }}categories/{{ . | urlize }}">{{ . }}</a>
+        {{ end }}
+    </div>
+  </div>
+{{end}}

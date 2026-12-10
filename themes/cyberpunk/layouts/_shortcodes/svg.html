@@ -1,0 +1,5 @@
+{{$svg := .Get 0}}
+<div class="tech-stack-icon">
+	{{ $svg  | readFile | safeHTML }}
+	<span>{{ .Get 1}}</span>
+</div>

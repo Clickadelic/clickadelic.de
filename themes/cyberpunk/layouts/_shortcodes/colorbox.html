@@ -1,0 +1,7 @@
+{{/* {{< colorbox color="#F5DF4D">}}Illuminating{{</colorbox>}} */}}
+{{ if .IsNamedParams }}
+<div class="color-box">
+	<div class="color-panel" style="background-color: {{ .Get "color"}}"></div>
+	<div class="color-name">{{- .Inner -}}</div>
+</div>
+{{end}}

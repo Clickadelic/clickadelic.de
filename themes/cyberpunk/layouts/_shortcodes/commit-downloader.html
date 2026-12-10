@@ -1,0 +1,24 @@
+<!-- https://github.com/{username}/{projectname}/archive/{sha}.zip -->
+<!-- https://bitbucket.org/<username>/<reponame>/get/<commitCODE>.tar.gz -->
+<form class="git-commit-downloader-form">
+	<select class="repo-select">
+		<option value="https://github.com">GitHub</option>
+		<option value="https://bitbucket.org">BitBucket</option>
+	</select>
+	<input type="text" id="repo-username" placeholder="Username">
+	<span class="slash first-slash">/</span>
+	<input type="text" id="repo-projectname" placeholder="Projectname">
+	<span class="slash second-slash">/</span>
+	<input type="text" id="get-or-archive" value="archive" disabled>
+	<span class="slash second-slash">/</span>
+	<input type="text" id="repo-hash" placeholder="commit-hash">
+	<button class="btn btn-primary" id="add-to-download-list" aria-label="Download" title="Add to download list">
+		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" class="bi bi-plus-lg"
+			viewBox="0 0 16 16">
+			<path fill-rule="evenodd"
+				d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+		</svg>
+	</button>
+</form>
+<ul class="list-unstyled mt-3" id="commit-download-list">
+</ul>

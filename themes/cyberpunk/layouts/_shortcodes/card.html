@@ -1,0 +1,30 @@
+{{ if .IsNamedParams }}
+{{ $src := .Get "src" | strings.TrimPrefix "/" }}
+{{ $image := resources.Get $src }}
+{{ $width := .Get "width" | default "600" }}
+{{ $height := .Get "height" | default "" }}
+{{ $quality := .Get "quality" | default "75" }}
+{{ if and $image (ne $image.MediaType.SubType "svg") }}
+{{ $image = $image.Resize (print $width "x" $height " q" $quality) }}
+{{ end }}
+<div class="card mb-3">
+	<div class="row g-0">
+		<div class="col-md-4">
+			{{ if $image }}
+			<img src="{{ $image.RelPermalink }}" class="img-fluid rounded-start" alt="{{ .Get "alt" | default $image.Name }}" />
+			{{ else }}
+			{{ warnf "card shortcode: resource not found: %s" $src }}
+			{{ end }}
+		</div>
+		<div class="col-md-8">
+			<div class="card-body">
+				<h4 class="card-title">{{ .Get "heading" }}</h4>
+				<h5>
+					<small class="text-muted">{{ .Get "date" }}</small>
+				</h5>
+				<p class="card-text">{{- .Inner -}}</p>
+			</div>
+		</div>
+	</div>
+</div>
+{{end}}

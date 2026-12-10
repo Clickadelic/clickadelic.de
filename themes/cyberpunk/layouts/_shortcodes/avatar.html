@@ -1,0 +1,11 @@
+{{ $src := .Get "src" }}
+{{ $image := resources.Get $src }}
+{{ $width := .Get "width" | default "200" }}
+{{ $height := .Get "height" | default "200" }}
+{{ $class := .Get "class" | default "image-fluid" }}
+
+{{ $image = $image.Resize (print $width "x" $height) }}
+
+<div class="avatar-frame">
+	<img src="{{ $image.RelPermalink }}" class="{{ $class }}" alt="{{ .Get "alt" | default $image.Name }}">
+</div>
