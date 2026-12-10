@@ -1,24 +1,129 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-US'
-title = 'My New Hugo Project'
+baseURL                    = 'https://clickadelic.de/'
+languageCode               = 'de-DE'
+title                      = 'Clickadelic'
+disableHugoGeneratorInject = true
+# Language Setup
+defaultContentLanguage               = 'de'
+defaultContentLanguageInSubdir       = true
+enableMissingTranslationPlaceholders = true
 
-[menus]
-  [[menus.main]]
-    name = 'Home'
-    pageRef = '/'
-    weight = 10
+enableEmoji = true
+[languages]
+	[languages.de]
+		title        = 'Clickadelic'
+		languageName = 'Deutsch'
+		languageCode = 'de-DE'
+		contentDir   = 'content/de'
+		weight       = 1
 
-  [[menus.main]]
-    name = 'Posts'
-    pageRef = '/posts'
-    weight = 20
+	[languages.en]
+		title        = 'Clickadelic'
+		languageName = 'English'
+		languageCode = 'en-EN'
+		contentDir   = 'content/en'
+		weight       = 2
 
-  [[menus.main]]
-    name = 'Tags'
-    pageRef = '/tags'
-    weight = 30
+		[languages.de.permalinks]
+			categories = 'kategorie/:slug'
+
+		[languages.en.permalinks]
+			categories = 'category/:slug'
+
+		# Menu Deutsch
+		[[languages.de.menu.main]]
+			identifier = "posts"
+			name       = "Posts"
+			url        = "/de/posts"
+			weight     = 20
+
+		[[languages.de.menu.main]]
+			identifier = "aboutPage"
+			name       = "About"
+			url        = "/de/about"
+			weight     = 30
+
+		[[languages.de.menu.main]]
+			identifier = "tagsPage"
+			name       = "Tags"
+			url        = "/de/tags"
+			weight     = 40
+
+		[[languages.de.menu.main]]
+			identifier = "contactPage"
+			name       = "Kontakt"
+			url        = "/de/kontakt"
+			weight     = 50
+
+		# Menu English
+		[[languages.en.menu.main]]
+			identifier = "posts"
+			name       = "Posts"
+			url        = "/en/posts"
+			weight     = 20
+
+		[[languages.en.menu.main]]
+			identifier = "aboutPage"
+			name       = "About"
+			url        = "/en/about"
+			weight     = 30
+
+		[[languages.en.menu.main]]
+			identifier = "tagsPage"
+			name       = "Tags"
+			url        = "/en/tags"
+			weight     = 40
+
+		[[languages.en.menu.main]]
+			identifier = "contactPage"
+			name       = "Contact"
+			url        = "/en/contact"
+			weight     = 50
+
+		# Footer menu links
+		[[languages.de.menu.footer]]
+			identifier = 'disclaimer'
+			name       = 'Impressum'
+			weight     = 10
+			url        = '/de/impressum'
+
+		[[languages.en.menu.footer]]
+			identifier = 'disclaimer'
+			name       = 'Disclaimer'
+			weight     = 10
+			url        = '/en/disclaimer'
+
+# Syntax Highlighting
+# github, dracula, monokai, fruity, native, solarized-light, solarized-dark, onedark, tango, pygments
+[markup]
+	[markup.highlight]
+		style   = "tango"
+		lineNos = true
+
+# Personal info
+[params]
+	copyrighthtml = 'Clickadelic ©'
+	DateForm      = "01. Januar 2006"
+
+	# Enable raw HTML
+	[markup.goldmark.renderer]
+		unsafe = true
+
+# Enable PHP
+[mediaTypes]
+	[mediaTypes."application/x-php"]
+		suffixes = ["php"]
+
+# Enable PHP output
+[outputFormats]
+	[outputFormats.PHP]
+		mediaType   = "application/x-php"
+		isPlainText = true
+		baseName    = "index"
+
+[outputs]
+	home = ["HTML", "JSON", "PHP", "RSS"]
 
 [module]
-  [module.hugoVersion]
-    extended = false
-    min = '0.146.0'
+	[module.hugoVersion]
+		extended = false
+		min      = '0.146.0'

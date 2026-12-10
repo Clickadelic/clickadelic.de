@@ -6,12 +6,8 @@
 </head>
 
 <body class="min-h-svh flex flex-col items-center justify-center bg-neutral-200 dark:bg-neutral-900">
-	<div class="animated-background">
-		<div class="shape shape-circle"></div>
-		<div class="shape shape-ring"></div>
-		<div class="shape shape-square"></div>
-		<div class="shape shape-diamond"></div>
-	</div>
+	{{ partial "animated-background.html" . }}
+
 	<header class="container mx-auto flex items-center justify-between p-3">
 		{{ partial "header.html" . }}
 	</header>

@@ -1,0 +1,70 @@
+{
+	{- $baseURL := .Site.BaseURL -
+	}
+}
+{
+	{- $.Scratch.Add "index" slice -
+	}
+}
+{
+	{- range .Site.Pages -
+	}
+}
+  {
+	{- if and .Title .Plain -
+	}
+}
+    {
+	{- $permalink := "" -
+	}
+}
+    {
+	{- if .Permalink -
+	}
+}
+      {
+	{- $permalink = .Permalink -
+	}
+}
+    {
+	{- else if .RelPermalink -
+	}
+}
+      {
+	{- $permalink = .RelPermalink -
+	}
+}
+    {
+	{- else -
+	}
+}
+      {
+	{- $permalink = $baseURL -
+	}
+}
+    {
+	{- end -
+	}
+}
+    {
+	{- $.Scratch.Add "index" (dict
+        "title"       .Title
+        "tags"        .Params.tags
+        "categories"  .Params.categories
+        "contents"    .Plain
+        "permalink"   $permalink
+    ) -
+	}
+}
+  {
+	{- end -
+	}
+}
+{
+	{- end -
+	}
+}
+{
+	{- $.Scratch.Get "index" | jsonify -
+	}
+}

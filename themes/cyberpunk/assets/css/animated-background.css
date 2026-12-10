@@ -1,0 +1,79 @@
+/* Animated background shapes */
+.animated-background {
+	position: absolute;
+	inset: 0;
+	overflow: hidden;
+	pointer-events: none;
+	z-index: 0;
+}
+
+.shape {
+	position: absolute;
+	opacity: 0.12;
+	will-change: transform;
+}
+
+.shape-circle {
+	width: 220px;
+	height: 220px;
+	border: 2px solid currentColor;
+	border-radius: 50%;
+	top: 10%;
+	left: 10%;
+	animation: float 24s ease-in-out infinite;
+}
+
+.shape-ring {
+	width: 320px;
+	height: 320px;
+	border: 1px solid currentColor;
+	border-radius: 50%;
+	right: 5%;
+	top: 15%;
+	animation: rotate 35s linear infinite;
+}
+
+.shape-square {
+	width: 100px;
+	height: 100px;
+	border: 2px solid currentColor;
+	bottom: 15%;
+	left: 25%;
+	transform: rotate(45deg);
+	animation: float 28s ease-in-out infinite reverse;
+}
+
+.shape-diamond {
+	width: 140px;
+	height: 140px;
+	border: 1px solid currentColor;
+	right: 20%;
+	bottom: 10%;
+	transform: rotate(45deg);
+	animation: rotate 45s linear infinite reverse;
+}
+
+@keyframes float {
+	0%,
+	100% {
+		translate: 0 0;
+	}
+	50% {
+		translate: 30px -40px;
+	}
+}
+
+@keyframes rotate {
+	from {
+		rotate: 0deg;
+	}
+	to {
+		rotate: 360deg;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.shape {
+		animation: none !important;
+	}
+}

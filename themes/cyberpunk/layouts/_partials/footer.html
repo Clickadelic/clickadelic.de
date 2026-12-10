@@ -1,1 +1,10 @@
-<p>Copyright {{ now.Year }}. All rights reserved.</p>
+<p class="mb-3">
+	{{ .Site.Params.copyrighthtml }} {{ now.Format "2006" }}.
+	{{ with .Site.Menus.footer }}
+	{{ range sort . }}
+	<a href="{{ index (apply (slice .URL) (.Params.urlFunc | default "relLangURL") ".") 0 }}"
+		title="{{ .Name }}">{{ .Pre }}{{ .Name }}</a>.
+	{{ end }}
+	{{ end }}
+	<a href="{{ "index.json" | absLangURL }}" title="JSON Feed">JSON Feed</a>.
+</p>

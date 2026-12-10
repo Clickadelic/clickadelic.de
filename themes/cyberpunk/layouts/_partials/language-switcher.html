@@ -1,0 +1,18 @@
+{{- if hugo.IsMultilingual }}
+<ul class="flex gap-2" aria-label="Language">
+	{{- $page := . }}
+	{{- range site.Languages }}
+	{{- $lang := . }}
+	{{- $target := "" }}
+	{{- range $page.AllTranslations }}
+	{{- if eq .Language.Lang $lang.Lang }}{{ $target = .RelPermalink }}{{ end }}
+	{{- end }}
+	{{- if not $target }}{{ $target = printf "/%s/" $lang.Lang }}{{ end }}
+	{{- $active := eq $lang.Lang site.Language.Lang }}
+	{{- $class := "px-2 py-1 rounded hover:bg-orange-200 dark:hover:bg-orange-900" }}
+	{{- if $active }}{{ $class = "px-2 py-1 rounded bg-orange-400 text-neutral-900 font-bold" }}{{ end }}
+	<li><a href="{{ $target }}" class="{{ $class }}" hreflang="{{ $lang.Lang }}" lang="{{ $lang.Lang }}"
+			{{- if $active }} aria-current="true"{{ end }}>{{ $lang.Lang | upper }}</a></li>
+	{{- end }}
+</ul>
+{{- end }}
