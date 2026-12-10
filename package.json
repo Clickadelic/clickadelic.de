@@ -1,0 +1,28 @@
+{
+	"name": "clickadelic",
+	"version": "1.0.0",
+	"description": "A nerdy website",
+	"keywords": [
+		"Clickadelic"
+	],
+	"homepage": "https://github.com/Clickadelic/clickadelic.de#readme",
+	"bugs": {
+		"url": "https://github.com/Clickadelic/clickadelic.de/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Clickadelic/clickadelic.de.git"
+	},
+	"license": "ISC",
+	"author": "Tobias Hopp",
+	"type": "commonjs",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"watch:css": "npx @tailwindcss/cli -i ./themes/cyberpunk/assets/css/input.css -o ./themes/cyberpunk/assets/css/main.css --watch"
+	},
+	"dependencies": {
+		"@tailwindcss/cli": "^4.3.5",
+		"tailwindcss": "^4.3.5"
+	}
+}
