@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.LanguageCode }}" dir="{{ or site.Language.LanguageDirection `ltr` }}">
+<html lang="{{ site.Language.LanguageCode }}" dir="{{ or site.Language.LanguageDirection `ltr` }}" data-theme="dark">
+
 <head>
-  {{ partial "head.html" . }}
+	{{ partial "head.html" . }}
 </head>
-<body>
-  <header>
-    {{ partial "header.html" . }}
-  </header>
-  <main>
-    {{ block "main" . }}{{ end }}
-  </main>
-  <footer>
-    {{ partial "footer.html" . }}
-  </footer>
+
+<body class="bg-background text-foreground">
+	<header>
+		{{ partial "header.html" . }}
+	</header>
+	<main>
+		{{ block "main" . }}{{ end }}
+	</main>
+	<footer>
+		{{ partial "footer.html" . }}
+	</footer>
 </body>
+
 </html>
