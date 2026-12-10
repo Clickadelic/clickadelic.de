@@ -1,18 +1,24 @@
 <!DOCTYPE html>
-<html lang="{{ site.Language.LanguageCode }}" dir="{{ or site.Language.LanguageDirection `ltr` }}" data-theme="dark">
+<html lang="{{ site.Language.LanguageCode }}" dir="{{ or site.Language.LanguageDirection `ltr` }}">
 
 <head>
 	{{ partial "head.html" . }}
 </head>
 
-<body class="bg-background text-foreground">
-	<header>
+<body class="min-h-svh flex flex-col items-center justify-center bg-neutral-200 dark:bg-neutral-900">
+	<div class="animated-background">
+		<div class="shape shape-circle"></div>
+		<div class="shape shape-ring"></div>
+		<div class="shape shape-square"></div>
+		<div class="shape shape-diamond"></div>
+	</div>
+	<header class="container mx-auto flex items-center justify-between p-3">
 		{{ partial "header.html" . }}
 	</header>
-	<main class="container mx-auto">
+	<main class="container mx-auto p-3">
 		{{ block "main" . }}{{ end }}
 	</main>
-	<footer>
+	<footer class="container mx-auto flex items-center justify-center p-3">
 		{{ partial "footer.html" . }}
 	</footer>
 </body>

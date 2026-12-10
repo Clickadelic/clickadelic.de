@@ -19,12 +19,18 @@
 	"main": "index.js",
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1",
-		"build": "hugo --cleanDestinationDir --gc --minify --enableGitInfo --templateMetricsHints",
-		"dev": "hugo server --watch --buildDrafts --cleanDestinationDir --disableFastRender --templateMetricsHints",
+		"build:css": "npx @tailwindcss/cli -i ./themes/cyberpunk/assets/css/input.css -o ./themes/cyberpunk/assets/css/main.css --minify",
+		"build:hugo": "hugo --cleanDestinationDir --gc --minify --enableGitInfo --templateMetricsHints",
+		"build": "npm run build:css && npm run build:hugo",
+		"dev:hugo": "hugo server --watch --buildDrafts --cleanDestinationDir --disableFastRender --noHTTPCache --templateMetricsHints",
+		"dev": "concurrently -n css,hugo -c magenta,cyan \"npm:watch:css\" \"npm:dev:hugo\"",
 		"watch:css": "npx @tailwindcss/cli -i ./themes/cyberpunk/assets/css/input.css -o ./themes/cyberpunk/assets/css/main.css --watch"
 	},
 	"dependencies": {
 		"@tailwindcss/cli": "^4.3.5",
 		"tailwindcss": "^4.3.5"
+	},
+	"devDependencies": {
+		"concurrently": "^10.1.0"
 	}
 }

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="de-DE" dir="ltr" data-theme="dark">
+<html lang="de-DE" dir="ltr">
 
 <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
 	<meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="light dark">
 <title>Post 2 | Clickadelic</title>
 
 
@@ -16,26 +16,31 @@
 
 </head>
 
-<body class="bg-background text-foreground">
-	<header>
-		<h1>Clickadelic</h1>
+<body class="min-h-svh flex flex-col items-center justify-center bg-neutral-200 dark:bg-neutral-900">
+	<div class="animated-background">
+		<div class="shape shape-circle"></div>
+		<div class="shape shape-ring"></div>
+		<div class="shape shape-square"></div>
+		<div class="shape shape-diamond"></div>
+	</div>
+	<header class="container mx-auto flex items-center justify-between p-3">
+		<h1><a href="/" class="text-2xl border-t-2 border-orange-400" title="Clickadelic">Clickadelic</a></h1>
 
-  <nav>
-    <ul>
-    <li>
-      <a href="/">Home</a>
-    </li>
-    <li>
-      <a aria-current="true" class="ancestor" href="/posts/">Posts</a>
-    </li>
-    <li>
-      <a href="/tags/">Tags</a>
-    </li>
-    </ul>
-  </nav>
-
+<nav>
+	<ul class="flex gap-3">
+<li>
+	<a href="/">Home</a>
+</li>
+<li>
+	<a aria-current="true" class="ancestor" href="/posts/">Posts</a>
+</li>
+<li>
+	<a href="/tags/">Tags</a>
+</li>
+	</ul>
+</nav>
 	</header>
-	<main class="container mx-auto">
+	<main class="container mx-auto p-3">
 		
   <h1>Post 2</h1>
 
@@ -57,7 +62,7 @@
 
 
 	</main>
-	<footer>
+	<footer class="container mx-auto flex items-center justify-center p-3">
 		<p>Copyright 2026. All rights reserved.</p>
 
 	</footer>
