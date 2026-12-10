@@ -1,0 +1,44 @@
+/* Cross-document page transitions (View Transition API), no JS required */
+@view-transition {
+	navigation: auto;
+}
+
+header {
+	view-transition-name: site-header;
+}
+
+footer {
+	view-transition-name: site-footer;
+}
+
+main {
+	view-transition-name: page-content;
+}
+
+@keyframes page-out {
+	to {
+		opacity: 0;
+		transform: translateY(-8px);
+	}
+}
+
+@keyframes page-in {
+	from {
+		opacity: 0;
+		transform: translateY(8px);
+	}
+}
+
+::view-transition-old(page-content) {
+	animation: 200ms ease-in both page-out;
+}
+
+::view-transition-new(page-content) {
+	animation: 300ms ease-out both page-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	@view-transition {
+		navigation: none;
+	}
+}
