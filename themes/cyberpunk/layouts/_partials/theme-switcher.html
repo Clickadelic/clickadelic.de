@@ -1,0 +1,8 @@
+<div class="flex gap-1" role="group" aria-label="{{ i18n "themeLabel" }}">
+	{{- range slice "light" "dark" "system" }}
+	<button type="button" data-theme-choice="{{ . }}" aria-pressed="false"
+		class="px-2 py-1 rounded cursor-pointer hover:bg-orange-200 dark:hover:bg-orange-900 aria-pressed:bg-orange-400 aria-pressed:text-neutral-900 aria-pressed:font-bold">
+		{{- i18n (printf "theme_%s" .) -}}
+	</button>
+	{{- end }}
+</div>

@@ -1,4 +1,4 @@
-[posts]
+[postsPage]
 	other = "Posts"
 
 [aboutPage]
@@ -12,3 +12,15 @@
 
 [disclaimer]
 	other = "Disclaimer"
+
+[themeLabel]
+	other = "Color scheme"
+
+[theme_light]
+	other = "Light"
+
+[theme_dark]
+	other = "Dark"
+
+[theme_system]
+	other = "System"

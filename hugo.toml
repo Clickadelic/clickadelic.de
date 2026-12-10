@@ -40,7 +40,7 @@ enableEmoji = true
 
 # Personal info
 [params]
-	copyrighthtml = 'Clickadelic Â©'
+	copyrighthtml = 'Clickadelic ©'
 	DateForm      = "01. Januar 2006"
 
 	# Enable raw HTML
