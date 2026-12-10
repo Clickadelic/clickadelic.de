@@ -1,4 +1,6 @@
-<h1><a href="{{ site.Home.RelPermalink }}" class="text-2xl font-oswald border-t-2 border-orange-400" title="{{ site.Title }}">{{ site.Title }}</a>
+<h1>
+	<a href="{{ site.Home.RelPermalink }}" class="text-2xl font-oswald border-t-2 border-orange-400"
+		title="{{ site.Title }}">{{ site.Title }}</a>
 </h1>
 {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
 {{ partial "language-switcher.html" . }}

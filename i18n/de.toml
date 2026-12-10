@@ -1,0 +1,14 @@
+[posts]
+	other = "Posts"
+
+[aboutPage]
+	other = "About"
+
+[tagsPage]
+	other = "Tags"
+
+[contactPage]
+	other = "Kontakt"
+
+[disclaimer]
+	other = "Impressum"

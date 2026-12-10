@@ -1,0 +1,29 @@
+[[main]]
+	identifier = "postsPage"
+	name       = "Posts"
+	url        = "/en/posts"
+	weight     = 20
+
+[[main]]
+	identifier = "aboutPage"
+	name       = "About"
+	url        = "/en/about"
+	weight     = 30
+
+[[main]]
+	identifier = "tagsPage"
+	name       = "Tags"
+	url        = "/en/tags"
+	weight     = 40
+
+[[main]]
+	identifier = "contactPage"
+	name       = "Contact"
+	url        = "/en/contact"
+	weight     = 50
+
+[[footer]]
+	identifier = "disclaimer"
+	name       = "Disclaimer"
+	url        = "/en/disclaimer"
+	weight     = 10
