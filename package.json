@@ -19,6 +19,8 @@
 	"main": "index.js",
 	"scripts": {
 		"test": "echo \"Error: no test specified\" && exit 1",
+		"build": "hugo --cleanDestinationDir --gc --minify --enableGitInfo --templateMetricsHints",
+		"dev": "hugo server --watch --buildDrafts --cleanDestinationDir --disableFastRender --templateMetricsHints",
 		"watch:css": "npx @tailwindcss/cli -i ./themes/cyberpunk/assets/css/input.css -o ./themes/cyberpunk/assets/css/main.css --watch"
 	},
 	"dependencies": {
