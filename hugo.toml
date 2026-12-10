@@ -1,4 +1,5 @@
-baseURL      = 'https://example.org/'
-languageCode = 'de-DE'
-title        = 'Clickadelic'
-theme        = 'cyberpunk'
+baseURL                    = 'https://example.org/'
+languageCode               = 'de-DE'
+title                      = 'Clickadelic'
+theme                      = 'cyberpunk'
+disableHugoGeneratorInject = true
