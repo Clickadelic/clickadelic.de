@@ -6,11 +6,11 @@ date: 2022-08-08T15:15:29.761Z
 lastmod: 2022-08-08T15:15:29.761Z
 draft: false
 layout: default
-tags: [About, Toby]
-keywords: [Full-Stack Developer, Javascript-Developer]
+tags: ["Tobias Hopp", "Toby"]
+keywords: ["Full-Stack Developer", "Javascript-Developer"]
 ---
 
-{{< figure src="/images/content/tobias/Sunshine-from-Amsterdam-Squared.jpg" loading="lazy" class="figure-avatar" alt="Portrait Tobias Hopp">}}
+{{< figure src="/images/content/tobias/Sunshine-from-Amsterdam-Squared.jpg" loading="lazy" class="rounded-full shape-outside-circle m-4" width="160" height="160" alt="Portrait Tobias Hopp">}}
 
 Hi! Thanks for spending one of your precious moments of your life on my website. I appreciate it.
 

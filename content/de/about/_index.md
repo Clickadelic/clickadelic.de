@@ -6,14 +6,10 @@ date: 2022-04-05T04:28:41+02:00
 lastmod: 2022-08-08T15:22:35.975Z
 draft: false
 layout: default
-tags:
-    - Tobias Hopp
-    - Toby
-keywords:
-    - Full-Stack Developer
-    - Javascript-Developer
+tags: ['Tobias Hopp', 'Toby']
+keywords: ['Full-Stack Developer', 'Javascript-Developer']
 ---
-
+ 
 {{< avatar src="/images/content/tobias/Sunshine-from-Amsterdam-Squared.jpg" class="rounded-full shape-outside-circle m-4" alt="Portrait Tobias Hopp" width="160" height="160" quality="90" >}}
 
 Hi - schön, dass Du einen Moment Deines Lebens auf meiner Seite verbringst, danke!

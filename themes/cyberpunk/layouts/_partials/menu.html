@@ -21,14 +21,14 @@ Renders a menu for the given menu ID.
 {{- define "_partials/inline/menu/walk.html" }}
 {{- $page := .page }}
 {{- range .menuEntries }}
-{{- $base := "border-t-2 border-transparent hover:border-orange-400/50" }}
+{{- $base := "border-t-2 border-transparent hover:border-mint-400/50" }}
 {{- $attrs := dict "href" .URL "class" $base }}
 {{- $url := strings.TrimSuffix "/" .URL }}
 {{- $here := strings.TrimSuffix "/" $page.RelPermalink }}
 {{- if or ($page.IsMenuCurrent .Menu .) (and $url (or (eq $here $url) (strings.HasPrefix $here (print $url "/")))) }}
-{{- $attrs = merge $attrs (dict "class" "border-t-2 border-orange-400" "aria-current" "page") }}
+{{- $attrs = merge $attrs (dict "class" "border-t-2 border-mint-400" "aria-current" "page") }}
 {{- else if $page.HasMenuCurrent .Menu .}}
-{{- $attrs = merge $attrs (dict "class" "border-t-2 border-orange-400" "aria-current" "true") }}
+{{- $attrs = merge $attrs (dict "class" "border-t-2 border-mint-400" "aria-current" "true") }}
 {{- end }}
 {{- $name := .Name }}
 {{- with .Identifier }}
