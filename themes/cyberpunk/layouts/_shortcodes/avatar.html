@@ -6,6 +6,5 @@
 
 {{ $image = $image.Resize (print $width "x" $height) }}
 
-<div class="avatar-frame">
-	<img src="{{ $image.RelPermalink }}" class="{{ $class }}" alt="{{ .Get "alt" | default $image.Name }}">
-</div>
+
+<img src="{{ $image.RelPermalink }}" class="{{ $class }}" alt="{{ .Get "alt" | default $image.Name }}">

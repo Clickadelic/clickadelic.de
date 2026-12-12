@@ -5,13 +5,13 @@
 	{{ partial "head.html" . }}
 </head>
 
-<body class="min-h-svh flex flex-col items-center justify-center bg-neutral-200 dark:bg-neutral-900">
+<body class="min-h-svh flex flex-col items-center justify-between bg-neutral-200 dark:bg-neutral-900">
 	{{ partial "animated-background.html" . }}
 
-	<header class="container mx-auto flex items-center justify-between p-3">
+	<header class="container mx-auto flex items-center justify-between px-3 py-5">
 		{{ partial "header.html" . }}
 	</header>
-	<main class="container mx-auto p-3">
+	<main class="container mx-auto p-3 grow">
 		{{ block "main" . }}{{ end }}
 	</main>
 	<footer class="container mx-auto flex items-center justify-center p-3">

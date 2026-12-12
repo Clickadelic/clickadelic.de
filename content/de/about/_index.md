@@ -14,7 +14,7 @@ keywords:
     - Javascript-Developer
 ---
 
-{{< avatar src="/images/content/tobias/Sunshine-from-Amsterdam-Squared.jpg" class="rounded-full" alt="Portrait Tobias Hopp" width="160" height="160" quality="90" >}}
+{{< avatar src="/images/content/tobias/Sunshine-from-Amsterdam-Squared.jpg" class="rounded-full shape-outside-circle m-4" alt="Portrait Tobias Hopp" width="160" height="160" quality="90" >}}
 
 Hi - schön, dass Du einen Moment Deines Lebens auf meiner Seite verbringst, danke!
 
@@ -36,6 +36,7 @@ Ich freu' mich in jedem Fall von Dir zu hören.
 
 ## Alive 'n kickin' {class="text-center my-5"}
 
+<div class="text-center flex flex-col gap-3">
 <blockquote><p>Ich mag' kein Gen-Fleisch von Klaus Schwab.</p></blockquote>
 <blockquote><p>Es gibt nichts brutaleres als ein weißes Blatt Papier.</p></blockquote>
 <blockquote><p>Rythmus, Timing, Präzision und <span class="flow">Flow</span></p></blockquote>
@@ -59,3 +60,4 @@ Ich freu' mich in jedem Fall von Dir zu hören.
 <blockquote><p>Gib' <strong>Gates</strong> keine Chance!</p></blockquote>
 <blockquote><p>Man muss die Feste feiern wie sie fallen &middot; <i>Zitat Raimund</i></p></blockquote>
 <blockquote><p>Was war vor der Schlammflut?</p></blockquote>
+</div>
